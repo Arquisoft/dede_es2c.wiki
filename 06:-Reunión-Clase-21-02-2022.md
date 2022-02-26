@@ -17,7 +17,7 @@
 ## Acuerdos en el Reparto de Trabajo adoptados para la próxima sesión:
  - Automatizar los diferentes tableros, [enlace](https://github.com/Arquisoft/dede_es2c/issues/44)
  - Todos los miembros del grupo, tienen como trabajo investigar en aquello que se les haya indicando, ya sea [back-end](https://github.com/Arquisoft/dede_es2c/issues/43) ó [front-end](https://github.com/Arquisoft/dede_es2c/issues/42)
- - [Revisión](https://github.com/Arquisoft/dede_es2c/issues/41) de la documentación, así como arreglar aquellos puntos que se ha indicado: [punto 8](https://github.com/Arquisoft/dede_es2c/issues/39), [punto 3](https://github.com/Arquisoft/dede_es2c/issues/40), [punto 2](https://github.com/Arquisoft/dede_es2c/issues/47)
+ - [Revisión](https://github.com/Arquisoft/dede_es2c/issues/41) de la documentación, así como arreglar aquellos puntos que se ha indicado: [punto 8](https://github.com/Arquisoft/dede_es2c/issues/39), [punto 3](https://github.com/Arquisoft/dede_es2c/issues/40), [punto 2](https://github.com/Arquisoft/dede_es2c/issues/47), [punto 9](https://github.com/Arquisoft/dede_es2c/issues/50)
  - Arreglo de los [diagramas de secuencia](https://github.com/Arquisoft/dede_es2c/issues/38) para que todos tengan un mismo aspecto.
  - Creación de una nueva página en la [wiki](https://github.com/Arquisoft/dede_es2c/issues/45) para las decisiones técnicas.
 
