@@ -1,0 +1,3 @@
+## Decisiones Técnicas
+- Documentación en espñaol. Acordado en la [reunión](https://github.com/Arquisoft/dede_es2c/wiki/Acta-Reuni%C3%B3n-Online-13-02-2022)
+- Base de datos: MongoDB. Acordado en la [reunión](https://github.com/Arquisoft/dede_es2c/wiki/Acta-Reuni%C3%B3n-Online-Clase-16-02-2022), correspondiente al [issue](https://github.com/Arquisoft/dede_es2c/issues/7)
