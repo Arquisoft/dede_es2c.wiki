@@ -7,8 +7,8 @@
 
 ## Acuerdos tomados: 
 Se ha repartido el trabajo por parte:
- - Página SignUp + LogIn -> Adrián Santamarina Romero - UO279062
- - Página Principal -> Rubén Rubio Del Castillo - UO276255 
+ - Página [SignUp + LogIn](https://github.com/Arquisoft/dede_es2c/issues/75) -> Adrián Santamarina Romero - UO279062
+ - [Página Principal](https://github.com/Arquisoft/dede_es2c/issues/76) -> Rubén Rubio Del Castillo - UO276255 
 
 ## Acuerdos en el Reparto de Trabajo adoptados para la próxima sesión:
  - Realizacion de las paginas.
