@@ -11,6 +11,7 @@ Se ha repartido el trabajo por parte:
  - [Página Principal](https://github.com/Arquisoft/dede_es2c/issues/76) -> Rubén Rubio Del Castillo - UO276255 
 
 Uso de Bootswatch para realizar el estilo de la página web
+Dependencia Axios para juntar el front-end de la aplicación con el back-end
 
 ## Acuerdos en el Reparto de Trabajo adoptados para la próxima sesión:
  - Realizacion de las paginas mencionadas en el apartado anterior.
