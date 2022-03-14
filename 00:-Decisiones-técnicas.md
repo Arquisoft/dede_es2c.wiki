@@ -4,3 +4,4 @@
 - Despliegue de la aplicación en [Heroku](https://github.com/Arquisoft/dede_es2c/wiki/07:-Reuni%C3%B3n-Clase-28-02-2022)
 - Uso de [Bootswatch](https://github.com/Arquisoft/dede_es2c/wiki/09:-Reuni%C3%B3n-Clase-07-03-2022) para el estilo de la página web
 - Dependecia [Axios](https://github.com/Arquisoft/dede_es2c/wiki/09:-Reuni%C3%B3n-Clase-07-03-2022) para juntar el front-end y back-end
+- [PostImages](https://postimages.org/) como sitio web donde se guardan las imágenes para su futura visualizacion en la aplicación, se ha comentado en este [issue](https://github.com/Arquisoft/dede_es2c/issues/97)
