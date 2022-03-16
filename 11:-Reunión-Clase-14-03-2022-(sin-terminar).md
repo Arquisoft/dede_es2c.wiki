@@ -20,3 +20,9 @@
 ## Revisión de estado de tareas en reuniones anteriores
 
 ## Bloqueos y tareas pendientes:
+- Fallo [despligue](https://github.com/Arquisoft/dede_es2c/issues/101), el nombre sigue siendo el inicial, cuando deberia ser dede_es2c
+- Boton [carrito](https://github.com/Arquisoft/dede_es2c/issues/103) no funcional
+- Boton [compra](https://github.com/Arquisoft/dede_es2c/issues/104) no funcional
+- Estandar [SOLID](https://github.com/Arquisoft/faq/issues/29) no consensuado
+- Funcionamiento de [PODs](https://github.com/Arquisoft/dede_es2c/issues/62)
+- Fallo [URL pedidos](https://github.com/Arquisoft/dede_es2c/issues/71)
