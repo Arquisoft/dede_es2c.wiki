@@ -6,11 +6,12 @@
  - Ana Fernández Ostio - UO275780
 
 ## Revisión 2º Entregable
-Intentar realizar un filtro de precio que sea usable
-Mirar decisiones arquitectonicas, bien redactado
-Arreglar package.json
-PODs
-Arreglar docuemntacion (meter mui y dependencias bien)
+
+ - Intentar realizar un filtro de precio que sea usable, preferiblemente utilizando un 'slider'.
+ - Realizar un documento donde se expliquen estas decisiones arquitectonicas.
+ - Arreglar package.json general, hay dependencias que no debereían estar.
+ - Comenzar a introducir los PODs en la aplicación
+ - Arreglar la documentación.
 
 ## Acuerdos tomados
 
