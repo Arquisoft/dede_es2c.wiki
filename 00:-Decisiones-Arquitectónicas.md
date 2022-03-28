@@ -7,15 +7,36 @@
 - [PostImages](https://postimages.org/) como sitio web donde se guardan las imágenes para su futura visualizacion en la aplicación, se ha comentado en este [issue](https://github.com/Arquisoft/dede_es2c/issues/97)
 
 ## Decisión Arquitectónica 1
- - **Título**: MongoDB como base de datos
+ - **Título**: elección Base de Datos
  - **Estado**: Aceptada
- - **Contexto**: Se necesita una base de datos para almacenar los diferentes datos que la aplicación vaya necesitando. El equipo de desarrollo había planteado la utilización de SQLite como otra opción
+ - **Contexto**: Se necesita una base de datos para almacenar los diferentes datos que la aplicación vaya necesitando. El equipo de desarrollo había planteado la utilización de SQLite o MongoDB
  - **Decisión**: Se ha escogido MongoDB junto con MongoAtlas como SGDB ya que este deja parcial libertad a la hora de añadir/actualizar/eliminar aquello que se necesite
  - **Consecuencias**: Familiarizarse con el nueva base de datos. Al principio puede suponer varios errores en con las conexiones.
 
 ## Decisión Arquitectonica 2
- - **Título**:
- - **Estado**:
- - **Contexto**:
- - **Decisión**:
+ - **Título**: Utilización de una nueva dependecia
+ - **Estado**: Aprobada
+ - **Contexto**: Se necesita juntar el front-end con el back-end de la aplicación de una forma sencilla para los desarrolladores
+ - **Decisión**: Se ha escogido utilizar Axios ya que simplifica mucho a la hora de pedir las diferentes solicitudes a la base de datos
+ - **Consecuencias**: Instalación de esta nueva dependecia y aprender a usarla
+
+## Decisión Arquitectonica 3
+ - **Título**: Dependecia para Componentes en el Front-End
+ - **Estado**: Aprobada
+ - **Contexto**: Se quiere utilizar una nueva dependecia para poder obtener de forma mas sencilla los compoenentes que pueda necesitar la aplicación
+ - **Decisión**: Se ha decidido utilizar MUI para utilizar los diferentes componentes que existen ya que es una libreria de libre acceso que ademas permite que se diseñe como el desarrollador y el cliente hayan acordado
+ - **Consecuencias**: Instalación de la dependecia
+
+## Decisión Arquitectonica 4
+ - **Título**: Despliegue de la aplicación
+ - **Estado**: -
+ - **Contexto**: Se necesita desplegar la aplicación en algun servidor para que esta pueda ser accesible desde cualquier punto.  
+ - **Decisión**: Se ha pensado en utilizar Heroku, ya que de forma gratuita para lo que se necesita es suficiente.
  - **Consecuencias**:
+
+## Decisión Arquitectonica 5
+ - **Título**: Imagenes en el front-end
+ - **Estado**: Aprobada
+ - **Contexto**: Se necesita tener las imagenes de los productos en la nube, ya que sino no se puede realizar la colocación de estos en la ventana de productos. Se ha pensado en utilizar Cloudinary o PostImages
+ - **Decisión**: Se ha decidido utilizar PostImages como lugar de almacenamiento de las imagenes, se guardara en la base de datos las diferentes URLs de estas imagenes para que puedan ser actualizadas o aquello que necesite el administrador de la aplicación.
+ - **Consecuencias**: Añadir un producto puede complicarse
