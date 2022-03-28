@@ -12,6 +12,7 @@
  - Seguir actualizando la [documentación]()
  - [Pruebas front](https://github.com/Arquisoft/dede_es2c/issues/137), cada miembro del equipo de desarollo tendra que realizar las diferentes pruebas de sus partes
  - [Pruebas back](https://github.com/Arquisoft/dede_es2c/issues/135), cada miembro del equipo de desarollo tendra que realizar las diferentes pruebas de sus partes
+ - [Completar](https://github.com/Arquisoft/dede_es2c/issues/146) funcionamiento pagina principal
 
 ## Revisión de estado de tareas en reuniones anteriores
  - [Problema](https://github.com/Arquisoft/dede_es2c/issues/138) con el funcionamiento con los pedidos
