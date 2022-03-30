@@ -17,14 +17,14 @@
  - **Título**: Utilización de una nueva dependecia
  - **Estado**: Aprobada
  - **Contexto**: Se necesita juntar el front-end con el back-end de la aplicación de una forma sencilla para los desarrolladores
- - **Decisión**: Se ha escogido utilizar Axios ya que simplifica mucho a la hora de pedir las diferentes solicitudes a la base de datos
+ - **Decisión**: Se ha escogido utilizar [Axios](https://www.npmjs.com/package/axios) ya que simplifica mucho a la hora de pedir las diferentes solicitudes a la base de datos
  - **Consecuencias**: Instalación de esta nueva dependecia y aprender a usarla
 
 ## Decisión Arquitectonica 3
  - **Título**: Dependecia para Componentes en el Front-End
  - **Estado**: Aprobada
  - **Contexto**: Se quiere utilizar una nueva dependecia para poder obtener de forma mas sencilla los compoenentes que pueda necesitar la aplicación
- - **Decisión**: Se ha decidido utilizar MUI para utilizar los diferentes componentes que existen ya que es una libreria de libre acceso que ademas permite que se diseñe como el desarrollador y el cliente hayan acordado
+ - **Decisión**: Se ha decidido utilizar [MUI](https://mui.com/) para utilizar los diferentes componentes que existen ya que es una libreria de libre acceso que ademas permite que se diseñe como el desarrollador y el cliente hayan acordado
  - **Consecuencias**: Instalación de la dependecia
 
 ## Decisión Arquitectonica 4
@@ -38,12 +38,19 @@
  - **Título**: Imagenes en el front-end
  - **Estado**: Aprobada
  - **Contexto**: Se necesita tener las imagenes de los productos en la nube, ya que sino no se puede realizar la colocación de estos en la ventana de productos. Se ha pensado en utilizar Cloudinary o PostImages
- - **Decisión**: Se ha decidido utilizar PostImages como lugar de almacenamiento de las imagenes, se guardara en la base de datos las diferentes URLs de estas imagenes para que puedan ser actualizadas o aquello que necesite el administrador de la aplicación.
+ - **Decisión**: Se ha decidido utilizar [PostImages](https://postimages.org/) como lugar de almacenamiento de las imagenes, se guardara en la base de datos las diferentes URLs de estas imagenes para que puedan ser actualizadas o aquello que necesite el administrador de la aplicación.
  - **Consecuencias**: Añadir un producto puede complicarse
 
 ## Decisión Arquitectonica 6
  - **Título**: Dependencia Mensajes modales
  - **Estado**: Aprobada
- - **Contexto**: Pzra que la aplicación sea más usable para el usuario se necesita añadir unos mensajes modales que en función del resultado que se haya obtenido, salgan por pantalla
- - **Decisión**: Se ha decidido utilizar SweetAlert2 ya que este permite una gran variedad de las cosas que se necesita. Como otra opción se encontraría Alert, viene por defecto con React.
+ - **Contexto**: Para que la aplicación sea más usable para el usuario se necesita añadir unos mensajes modales que en función del resultado que se haya obtenido, salgan por pantalla
+ - **Decisión**: Se ha decidido utilizar [SweetAlert2](https://sweetalert2.github.io/) ya que este permite una gran variedad de las cosas que se necesita. Como otra opción se encontraría Alert, viene por defecto con React.
  - **Consecuencias**: Cambio del código que se obtiene, además de añadir una nueva dependencia al sistema
+
+## Decisión Arquitectonica 7
+ - **Título**: Generación de códigos random
+ - **Estado**: Aprobada
+ - **Contexto**: Se necesita que se generen código aleatorios para los productos ya que asi es casi imposible que estos coincidan 
+ - **Decisión**: Se ha decidido utilizar [UUID](https://www.npmjs.com/package/uuid) para la generación de estos códigos.
+ - **Consecuencias**: Los códigos pueden llegar a ser muy largos
