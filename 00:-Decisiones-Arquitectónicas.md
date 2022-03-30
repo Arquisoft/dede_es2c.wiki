@@ -40,3 +40,10 @@
  - **Contexto**: Se necesita tener las imagenes de los productos en la nube, ya que sino no se puede realizar la colocación de estos en la ventana de productos. Se ha pensado en utilizar Cloudinary o PostImages
  - **Decisión**: Se ha decidido utilizar PostImages como lugar de almacenamiento de las imagenes, se guardara en la base de datos las diferentes URLs de estas imagenes para que puedan ser actualizadas o aquello que necesite el administrador de la aplicación.
  - **Consecuencias**: Añadir un producto puede complicarse
+
+## Decisión Arquitectonica 6
+ - **Título**: Dependencia Mensajes modales
+ - **Estado**: Aprobada
+ - **Contexto**: Pzra que la aplicación sea más usable para el usuario se necesita añadir unos mensajes modales que en función del resultado que se haya obtenido, salgan por pantalla
+ - **Decisión**: Se ha decidido utilizar SweetAlert2 ya que este permite una gran variedad de las cosas que se necesita. Como otra opción se encontraría Alert, viene por defecto con React.
+ - **Consecuencias**: Cambio del código que se obtiene, además de añadir una nueva dependencia al sistema
