@@ -54,3 +54,24 @@
  - **Contexto**: Se necesita que se generen código aleatorios para los productos ya que asi es casi imposible que estos coincidan 
  - **Decisión**: Se ha decidido utilizar [UUID](https://www.npmjs.com/package/uuid) para la generación de estos códigos.
  - **Consecuencias**: Los códigos pueden llegar a ser muy largos
+
+## Decisión Arquitectonica 8
+ - **Título**: conexión base datos
+ - **Estado**: Aprobada
+ - **Contexto**: Se necesita crear una conexión con la base de datos
+ - **Decisión**: Se ha decidido utilizar [Mongoose](https://mongoosejs.com/).
+ - **Consecuencias**: Instalación de una nueva dependencia
+
+## Decisión Arquitectonica 9
+ - **Título**: Diseño base de datos en backend
+ - **Estado**: Aprobada
+ - **Contexto**: Se necesita diseñar la base de datos según se encuentra en la base de datos
+ - **Decisión**: Se ha decidido utilizar [Express](https://expressjs.com/es/).
+ - **Consecuencias**: Nunca se ha trabajado con ello
+
+## Decisión Arquitectonica 10
+ - **Título**: Peticiones a la base de datos
+ - **Estado**: Aprobada
+ - **Contexto**: Se necesita pedir peticiones a la base de datos
+ - **Decisión**: Se ha decidido utilizar [Node](https://nodejs.org/es/).
+ - **Consecuencias**: Nunca se ha trabajado con ello
