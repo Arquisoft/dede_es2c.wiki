@@ -8,3 +8,4 @@
 - API 
 - Adminitrador lo del almacen 
 - Form 
+- Ver si cambiamos nombre de DeDe a DeDell
