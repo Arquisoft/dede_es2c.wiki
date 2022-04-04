@@ -1,0 +1,10 @@
+- Administrador pueda crear catgorias
+- Actiualizacion de las pegatinas
+- Meter colores
+- POD
+- Cambiar base de datos
+- Pasar test
+- Carrito
+- API 
+- Adminitrador lo del almacen 
+- Form 
