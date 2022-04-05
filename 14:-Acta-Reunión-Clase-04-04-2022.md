@@ -21,8 +21,11 @@
 ## Acuerdos tomados
  - Cambiar base de datos, añadir un esquema que sea de categorias y otro para el carrito
  - Ademas de arreglar todos los cambios comentados en el apartado anterior
+ - Arreglar el formato de imagenes 
+ - Header dinamica en funcion del tipo de usuario
 
 ## Debatir entre miembros de desarrollo
  - Mirar si se introduce la internacionalizacion a la aplicacion
  - Nonbre de la aplicacion
  - Estilo de esta
+ - Si administrador puede ver los pedidos filtrados por 
