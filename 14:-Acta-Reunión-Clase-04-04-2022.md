@@ -28,4 +28,5 @@
  - Mirar si se introduce la internacionalizacion a la aplicacion
  - Nonbre de la aplicacion
  - Estilo de esta
- - Si administrador puede ver los pedidos filtrados por 
+ - Si administrador puede ver los pedidos filtrados por cliente
+ - Refactorizar código segun nos ha comentado Hugo
