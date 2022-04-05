@@ -5,7 +5,7 @@
  - Adrián Santamarina Romero - UO279062
  - Ana Fernández Ostio - UO275780
 
-## Revision de Prototipo v.1 + Documentacion v.1:
+## Revision de Prototipo v1.0 + Documentacion v1.0:
  - Añadir un comentario en la ventana de Pago para que el cliente sepa que se esta accediendo a su POD a través de la aplicación
  - Buscar un estilo para la aplicación para diferenciarse del resto
  - Arreglar los tests de front ya que hace que el despliegue falle
