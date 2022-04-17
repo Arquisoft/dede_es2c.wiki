@@ -25,7 +25,7 @@
  - Header dinamica en funcion del tipo de usuario
  - Despliegue de la aplicacion en ASW
 
-## Debatir entre miembros de desarrollo
+## Debatir entre los miembros
  - Mirar si se introduce la internacionalizacion a la aplicacion
  - Nonbre de la aplicacion
  - Estilo de esta
