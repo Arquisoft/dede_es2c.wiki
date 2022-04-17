@@ -21,10 +21,10 @@
 
 ## Decisión Arquitectonica 4
  - **Título**: Despliegue de la aplicación
- - **Estado**: -
+ - **Estado**: Rechazada
  - **Contexto**: Se necesita desplegar la aplicación en algun servidor para que esta pueda ser accesible desde cualquier punto.  
- - **Decisión**: Se ha pensado en utilizar Heroku, ya que de forma gratuita para lo que se necesita es suficiente.
- - **Consecuencias**:
+ - **Decisión**: Se ha pensado en utilizar Heroku, ya que de forma gratuita para lo que se necesita es suficiente. Esta plataforma tiene limite de intentos para el despliegue, se ha agotado este numero. 
+ - **Consecuencias**: tomar nueva decision acerca de que donde se despliega la Aplicacion
 
 ## Decisión Arquitectonica 5
  - **Título**: Imagenes en el front-end
@@ -67,3 +67,10 @@
  - **Contexto**: Se necesita pedir peticiones a la base de datos
  - **Decisión**: Se ha decidido utilizar [Node](https://nodejs.org/es/).
  - **Consecuencias**: Nunca se ha trabajado con ello
+
+## Decisión Arquitectonica 11
+ - **Título**: Despliegue de la aplicación
+ - **Estado**: Aprobada
+ - **Contexto**: Se necesita desplegar la aplicación en algun servidor para que esta pueda ser accesible desde cualquier punto.  
+ - **Decisión**: Se ha decidido utilizar AWS, ya que ha sido una de las recomendaciones del profesor de la asignatura
+ - **Consecuencias**: Creacion de una cuenta en la que se necesita ayuda del profesor
