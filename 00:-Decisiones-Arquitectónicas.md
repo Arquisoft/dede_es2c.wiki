@@ -74,3 +74,11 @@
  - **Contexto**: Se necesita desplegar la aplicación en algun servidor para que esta pueda ser accesible desde cualquier punto.  
  - **Decisión**: Se ha decidido utilizar AWS, ya que ha sido una de las recomendaciones del profesor de la asignatura
  - **Consecuencias**: Creacion de una cuenta en la que se necesita ayuda del profesor
+
+
+## Decisión Arquitectonica 12
+ - **Título**: API envío
+ - **Estado**: Aprobada
+ - **Contexto**: Se necesita una API que nos de el precio de envio en funcion de la direccion que se le pase del cliente
+ - **Decisión**: Se ha decidido usar EasyPost para calcularlo.
+ - **Consecuencias**: No se ha trabajado con ella y puede dar problemas al sacar la direccion del POD
