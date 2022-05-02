@@ -75,10 +75,16 @@
  - **Decisión**: Se ha decidido utilizar AWS, ya que ha sido una de las recomendaciones del profesor de la asignatura
  - **Consecuencias**: Creacion de una cuenta en la que se necesita ayuda del profesor
 
-
 ## Decisión Arquitectonica 12
  - **Título**: API envío
  - **Estado**: Aprobada
  - **Contexto**: Se necesita una API que nos de el precio de envio en funcion de la direccion que se le pase del cliente
  - **Decisión**: Se ha decidido usar EasyPost para calcularlo.
  - **Consecuencias**: No se ha trabajado con ella y puede dar problemas al sacar la direccion del POD
+
+## Decisión Arquitectonica 13
+ - **Título**: Contexto de Sesión
+ - **Estado**: Aprobada
+ - **Contexto**: Se neceisa guardar quien es el usuario que esta logeado en ese instante
+ - **Decisión**: Se ha decidido usar JSON Web Token
+ - **Consecuencias**: Puede que genere fallos de seguridad, no se ha trabajado con ello, necesrio de una funcion para poder sacar la informacion obtenida
