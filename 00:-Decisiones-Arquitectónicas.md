@@ -88,3 +88,10 @@
  - **Contexto**: Se neceisa guardar quien es el usuario que esta logeado en ese instante
  - **Decisión**: Se ha decidido usar JSON Web Token
  - **Consecuencias**: Puede que genere fallos de seguridad, no se ha trabajado con ello, necesrio de una funcion para poder sacar la informacion obtenida
+
+## Decisión Arquitectonica 14
+ - **Título**: Encriptación constraseña
+ - **Estado**: Aprobada
+ - **Contexto**: Se neceisa guardar la contraseña del cliente cuando se registre en la aplicación y ademas mantener la privacidad de estos
+ - **Decisión**: Se ha decidido usar bcrypt.
+ - **Consecuencias**: Instalacion de una nueva dependencia, en backend, hay que comprobar si las contraseñas encriptadas son iguales. 
