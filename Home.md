@@ -17,7 +17,7 @@ Wiki del grupo ES_2C.
  - [11: Reunión Clase 14 03 2022](https://github.com/Arquisoft/dede_es2c/wiki/11:-Reuni%C3%B3n-Clase-14-03-2022)
  - [12: Reunión Clase 21 03 2022](https://github.com/Arquisoft/dede_es2c/wiki/12:-Reuni%C3%B3n-Clase-21-03-2022)
  - [13: Reunión Clase 28 03 2022](https://github.com/Arquisoft/dede_es2c/wiki/13:-Reuni%C3%B3n-Clase-28-03-2022)
- - [14: Reunión Clase 04 04 2022](https://github.com/Arquisoft/dede_es2c/wiki/14:-Acta-Reuni%C3%B3n-Clase-04-04-2022)
+ - [14: Reunión Clase 04 04 2022](https://github.com/Arquisoft/dede_es2c/wiki/14:-Reuni%C3%B3n-Clase-04-04-2022)
  - [15: Reunión Clase 18 04 2022](https://github.com/Arquisoft/dede_es2c/wiki/15:-Reuni%C3%B3n-Clase-18-04-2022)
  - [16: Reunión Clase 25 04 2022](https://github.com/Arquisoft/dede_es2c/wiki/16:-Acta-Reuni%C3%B3n-Clase-25-04-2022)
 
