@@ -20,6 +20,7 @@ Wiki del grupo ES_2C.
  - [14: Reunión Clase 04 04 2022](https://github.com/Arquisoft/dede_es2c/wiki/14:-Reuni%C3%B3n-Clase-04-04-2022)
  - [15: Reunión Clase 18 04 2022](https://github.com/Arquisoft/dede_es2c/wiki/15:-Reuni%C3%B3n-Clase-18-04-2022)
  - [16: Reunión Clase 25 04 2022](https://github.com/Arquisoft/dede_es2c/wiki/16:-Acta-Reuni%C3%B3n-Clase-25-04-2022)
+ - [17: Reunión Online 04 05 2022](https://github.com/Arquisoft/dede_es2c/wiki/17:-Reuni%C3%B3n-Online-02-05-2022)
 
 ## Miembros del equipo
  - Rubén Rubio Del Castillo - UO276255 
