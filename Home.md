@@ -1,5 +1,8 @@
 Wiki del grupo ES_2C. 
 
+## Trabajo realizado por los miembros del equipo
+Se ha creado una página en la [Wiki](https://github.com/Arquisoft/dede_es2c/wiki/Trabajo-Realizado-por-los-miembros) donde se pueden ver los enlaces a los issues que marcan el trabajo de cada uno de los miembros durante la realizacion del proyecto. 
+
 ## Decisiones arquitectonicas:
  - [Documento](https://github.com/Arquisoft/dede_es2c/wiki/00:-Decisiones-Arquitect%C3%B3nicas) con las decisiones arquitectonicas que se han ido tomado a lo largo del desarrollo del proyecto
 
