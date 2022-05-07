@@ -4,7 +4,7 @@
  - Ana Fernández Ostio - UO275780
 
 ## Acuerdos tomados
-Se ha dedecido solucionar los diferentes problemas que se nos han comentado en la presentación de la aplicación. Tras ello, se ha dividido el trabajo de la sigueinte manera:
+Se ha dedecido solucionar los diferentes problemas que se nos han comentado en la presentación de la aplicación. Tras ello, se ha dividido el trabajo entre los miembros presentados de la sigueinte manera:
  - Efrén García Valencia - UO277189: 
    - Arreglo diagrama 9 (diagrama de despliegue)
  - Darío Martínez Bajo - UO278290:
